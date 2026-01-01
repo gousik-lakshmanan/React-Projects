@@ -1,0 +1,58 @@
+.product {
+    width: 220px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.product .img {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+}
+
+.product .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 🔥 VERY IMPORTANT */
+}
+
+.details {
+    padding: 10px;
+    text-align: center;
+}
+
+.details h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.details p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.details button {
+    padding: 6px 14px;
+    background-color: teal;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.details button:hover {
+    background-color: #006666;
+}
+
+
+.btn-remove{
+    background-color: rgb(243, 80, 80) !important;
+}

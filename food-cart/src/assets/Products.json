@@ -1,0 +1,119 @@
+[
+  {
+    "id": 1,
+    "name": "Farmers Pick",
+    "amt": "299",
+    "shop": "Pizza Hut",
+    "ftype": "pizza",
+    "pic": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143",
+    "latest": "No"
+  },
+  {
+    "id": 3,
+    "name": "Veg Supreme",
+    "amt": "329",
+    "shop": "Pizza Hut",
+    "ftype": "pizza",
+    "pic": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e",
+    "latest": "No"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Burger",
+    "amt": "199",
+    "shop": "Burger King",
+    "ftype": "burger",
+    "pic": "https://images.unsplash.com/photo-1550547660-d9450f859349",
+    "latest": "Yes"
+  },
+  {
+    "id": 6,
+    "name": "French Fries",
+    "amt": "99",
+    "shop": "McDonalds",
+    "ftype": "snack",
+    "pic": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877",
+    "latest": "No"
+  },
+  {
+    "id": 7,
+    "name": "Chicken Shawarma",
+    "amt": "179",
+    "shop": "Arabian Hut",
+    "ftype": "shawarma",
+    "pic": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+    "latest": "Yes"
+  },
+  {
+    "id": 8,
+    "name": "Grilled Sandwich",
+    "amt": "129",
+    "shop": "Cafe Coffee Day",
+    "ftype": "sandwich",
+    "pic": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af",
+    "latest": "No"
+  },
+  {
+    "id": 9,
+    "name": "Pasta Alfredo",
+    "amt": "249",
+    "shop": "Italiano",
+    "ftype": "pasta",
+    "pic": "https://images.unsplash.com/photo-1521389508051-d7ffb5dc8b8f",
+    "latest": "Yes"
+  },
+  {
+    "id": 10,
+    "name": "Chicken Biryani",
+    "amt": "299",
+    "shop": "Biryani House",
+    "ftype": "biryani",
+    "pic": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8",
+    "latest": "Yes"
+  },
+  {
+    "id": 11,
+    "name": "Veg Biryani",
+    "amt": "249",
+    "shop": "Biryani Zone",
+    "ftype": "biryani",
+    "pic": "https://images.unsplash.com/photo-1633945274309-2c16c9682a8f",
+    "latest": "No"
+  },
+  {
+    "id": 12,
+    "name": "Chicken Nuggets",
+    "amt": "159",
+    "shop": "KFC",
+    "ftype": "snack",
+    "pic": "https://images.unsplash.com/photo-1604908554164-f35dbd56c33f",
+    "latest": "No"
+  },
+  {
+    "id": 13,
+    "name": "Tandoori Chicken",
+    "amt": "399",
+    "shop": "Punjabi Dhaba",
+    "ftype": "chicken",
+    "pic": "https://images.unsplash.com/photo-1598515213692-5f252f75d7e2",
+    "latest": "Yes"
+  },
+  {
+    "id": 14,
+    "name": "Chocolate Cake",
+    "amt": "199",
+    "shop": "Cake World",
+    "ftype": "dessert",
+    "pic": "https://images.unsplash.com/photo-1605478520801-01d8d5e1eeb7",
+    "latest": "No"
+  },
+  {
+    "id": 15,
+    "name": "Ice Cream Sundae",
+    "amt": "149",
+    "shop": "Cream Stone",
+    "ftype": "dessert",
+    "pic": "https://images.unsplash.com/photo-1505253216365-6f7a2b8c2c3f",
+    "latest": "Yes"
+  }
+]

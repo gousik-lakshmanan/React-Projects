@@ -1,0 +1,42 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(97, 228, 97);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div{
+    color: white;
+    text-align: center;
+}
+
+div h3{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+div button{
+    border: none;
+    background-color: rgb(99, 99, 238);
+    color: wheat;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+b{
+    color: purple;
+    background-color: white;
+    border-radius: 50px;
+    padding: 5px;
+}
+
+.get{
+    cursor: pointer;
+}
+
+.get:hover{
+    background-color: rgb(78, 218, 101);
+}

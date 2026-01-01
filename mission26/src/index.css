@@ -1,0 +1,149 @@
+/* .bannerText{
+  color: green;
+}
+
+.code{
+  color: yellow;
+}
+
+.error{
+  color: red;
+} */
+
+/* for proptut styling */
+/* .student {
+  display: inline-block;        
+  margin-bottom: 10px;
+}
+
+.student table {
+  border-collapse: collapse;    
+  width: 200px;
+  border: 1px solid black;
+}
+
+.student table td,
+.student table th {
+  border: 1px solid black;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+.student table th {
+  width: 100px;
+  background-color: #f2f2f2;    
+  font-weight: 600;
+} */
+
+
+/* for profile project */
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Edu+QLD+Hand:wght@400..700&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,303..936&display=swap');
+
+*{
+  box-sizing: border-box;
+}
+
+#root{
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h3{
+  margin: 10px 0;
+}
+
+h6{
+  margin: 5px 0;
+  text-transform: uppercase;
+}
+
+p{
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+}
+
+.card-container{
+  background-color: gray;
+  border-radius: 5px;
+  color: white;
+  padding-top: 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.pro{
+  color: silver;
+  background: red;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 3px 8px;
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+
+.online{
+  background-color: greenyellow;
+}
+
+.offline{
+  background-color: orange;
+}
+
+img{
+  border: 3px solid blue;
+  border-radius: 50px;
+  padding: 7px;
+}
+.buttons{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+button.primary{
+  background-color: blue;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 10px 20px;
+}
+
+button.primary.outline{
+  background-color: transparent;
+  border: 2px solid blue;
+  border-radius: 5px;
+}
+
+.skills{
+  background-color: darkgray;
+  text-align: center;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.skills ul{
+  list-style-type: none;
+}
+
+.skills ul li{
+  background-color: gray;
+  border-radius: 3px;
+  display: inline-block;
+  margin: 5px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
